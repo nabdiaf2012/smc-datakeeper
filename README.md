@@ -23,3 +23,21 @@ Tasks are tracked on a Trello Kanban board: [paste your Trello URL]
 
 ## Status
 In progress. Final project for SDEV 220.
+## Project structure
+
+```## Project structure
+smc-datakeeper/
+├── README.md
+├── .gitignore
+├── main.py
+├── models.py
+├── validation.py
+├── storage.py
+├── report.py
+├── gui.py
+├── tests/
+│   └── test_validation.py
+├── data/
+│   └── sample_parts.csv
+└── docs/
+```
