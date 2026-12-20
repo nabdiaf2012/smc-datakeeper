@@ -1,0 +1,2 @@
+# SMC DataKeeper has no external dependencies.
+# It uses only the Python standard library (Python 3.8 or newer).
