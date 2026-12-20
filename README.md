@@ -25,7 +25,9 @@ Tasks are tracked on a Trello Kanban board: [paste your Trello URL]
 In progress. Final project for SDEV 220.
 ## Project structure
 
-```## Project structure
+## Project structure
+
+```
 smc-datakeeper/
 ├── README.md
 ├── .gitignore
@@ -34,10 +36,28 @@ smc-datakeeper/
 ├── validation.py
 ├── storage.py
 ├── report.py
-├── gui.py
 ├── tests/
 │   └── test_validation.py
-├── data/
-│   └── sample_parts.csv
-└── docs/
+└── data/
+    └── sample_parts.csv
 ```
+```
+## How to run
+1. Install Python 3.
+2. Run: python main.py
+3. Use the menu to view, add, and search parts, create distributor orders, and generate the summary report.
+
+## Run the tests
+python -m unittest discover tests
+
+## Files
+- main.py: menu and program entry point
+- models.py: Product, Distributor, and Order classes
+- validation.py: input validation rules
+- storage.py: CSV loading and saving
+- report.py: summary report generation
+- data/sample_parts.csv: sample (fictional) data
+- tests/test_validation.py: unit tests
+
+## Project board
+Trello: <https://trello.com/b/0ECfb4hJ/smc-datakeeper>
