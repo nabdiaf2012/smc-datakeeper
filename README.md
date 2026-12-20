@@ -20,7 +20,7 @@ This is a hypothetical academic project. It has no affiliation with SMC, and all
 2. Download or clone this repository.
 3. From the project folder, run: `python main.py`
 4. Use the menu to view, add, and search parts, create distributor orders, and generate the summary report.
-
+5. "No external libraries are required. See requirements.txt."
 ## Run the tests
 
 ```
